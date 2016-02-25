@@ -1,4 +1,5 @@
-[![Build Status](https://travis-ci.org/uschi2000/syntactic-paths.svg)](https://travis-ci.org/uschi2000/syntactic-paths)
+[![CircleCI Build Status](https://circleci.com/gh/sagea-ai/sagea-paths/tree/develop.svg)](https://circleci.com/gh/sagea-ai/sagea-paths)
+[![Download](https://api.bintray.com/packages/sagea-ai/releases/sagea-paths/images/download.svg) ](https://bintray.com/sagea-ai/releases/sagea-paths/_latestVersion)
 
 Syntactic Path Library
 ======================
