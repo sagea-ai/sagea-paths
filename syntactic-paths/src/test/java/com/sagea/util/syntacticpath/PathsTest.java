@@ -1,5 +1,5 @@
 /*
- * Copyright 2016 SAGEA Labs (P) Ltd. All rights reserved.
+ * (c) Copyright 2016 SAGEA Labs (P) Ltd. All rights reserved.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.

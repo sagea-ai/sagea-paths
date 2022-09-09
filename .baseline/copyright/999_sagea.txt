@@ -1,1 +1,0 @@
-Copyright ${today.year} SAGEA Labs (P) Ltd. All rights reserved.
