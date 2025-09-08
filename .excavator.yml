@@ -1,0 +1,11 @@
+# This file is managed automatically..
+
+auto-label:
+  names:
+    versions-props/upgrade-all: [ "merge when ready" ]
+    circleci/manage-circleci: [ "merge when ready" ]
+  tags:
+    donotmerge: [ "do not merge" ]
+    cleanup: [ "merge when ready" ]
+    automerge: [ "merge when ready" ]
+    release: [ "release" ]
