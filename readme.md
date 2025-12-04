@@ -1,3 +1,7 @@
+<p align="right">
+<a href="https://release.general.dmz.sagea.tech/sagea-ai/sagea-paths"><img src="https://img.shields.io/badge/Perform%20an-Release-success.svg" alt="Release"></a>
+</p>
+
 [![CircleCI Build Status](https://circleci.com/gh/sagea-ai/sagea-paths/tree/develop.svg)](https://circleci.com/gh/sagea-ai/sagea-paths)
 [![Download](https://api.bintray.com/packages/sagea-ai/releases/sagea-paths/images/download.svg) ](https://bintray.com/sagea-ai/releases/sagea-paths/_latestVersion)
 
