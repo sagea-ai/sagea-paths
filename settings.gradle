@@ -1,14 +1,3 @@
-buildscript {
-    repositories {
-        mavenCentral()
-        gradlePluginPortal()
-    }
-    dependencies {
-        classpath 'com.palantir.gradle.jdks:gradle-jdks-settings:0.86.0'
-    }
-}
-apply plugin: 'com.palantir.jdks.settings'
-rootProject.name = 'syntactic-paths-root'
+rootProject.name = 'sagea-paths'
 
-include 'syntactic-paths'
-
+include 'sagea-paths'

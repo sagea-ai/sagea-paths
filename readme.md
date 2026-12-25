@@ -9,7 +9,7 @@ Gradle:
 
 ```groovy
 dependencies {
-    implementation 'com.sagea.syntactic-paths:syntactic-paths:0.26.0'
+    implementation 'com.sagea:sagea-paths:0.26.0'
 }
 ```
 
@@ -19,6 +19,18 @@ Java:
 Path foo = Paths.get("/a", "b").resolve("c");  // represents /a/b/c
 Path bar = foo.relativize(Paths.get("/a"));    // represents b/c
 ```
+
+## Build
+
+Use JDK 17 or later (with `javac`). Set `JAVA_HOME` to that JDK if it is not the default.
+
+```bash
+./gradlew build
+./gradlew publish
+```
+
+The build creates the main jar, sources jar and javadoc jar under `sagea-paths/build/libs`.
+`./gradlew publish` writes the Maven artifacts to `sagea-paths/build/repo`.
 
 ## License
 
